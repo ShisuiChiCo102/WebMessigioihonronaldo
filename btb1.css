@@ -1,0 +1,25 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+    row-gap: 20px;
+
+}
+
+.item {
+background-color: #c8d7e8;
+border-radius: 20px;
+width: 250px;
+height: 380px;
+padding: 10px;
+align-items: center;
+display: flex;
+flex-direction: column;
+}
+
+div img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
